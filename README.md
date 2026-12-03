@@ -31,7 +31,7 @@ A production-ready WhatsApp AI agent with RAG, intelligent LLM routing, and pers
 
 1. **Clone & Setup**:
    ```bash
-   git clone https://github.com/cleven12/whatsapp-ai-assistant.git && cd whatsapp-ai-assistant
+   git clone https://github.com/johncharlessarwi-dot/whatsapp-ai-assistant.git && cd whatsapp-ai-assistant
    cp .env.example .env
    ```
 2. **Configure**: Add your API keys to `.env`.
@@ -39,6 +39,8 @@ A production-ready WhatsApp AI agent with RAG, intelligent LLM routing, and pers
    ```bash
    docker compose up --build
    ```
+
+For local Flask debugging only, set `FLASK_DEBUG=1`. The application entry point keeps debug mode disabled when the variable is unset; production deployments should use the included Gunicorn configuration.
 
 ---
 
