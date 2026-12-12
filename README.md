@@ -10,6 +10,8 @@
 
 # 🤖 WhatsApp AI Assistant
 
+[![Proprietary License](https://img.shields.io/badge/license-Proprietary-red.svg)](LICENSE)
+
 A production-ready WhatsApp AI agent with RAG, intelligent LLM routing, and persistent memory.
 
 <p align="center">
