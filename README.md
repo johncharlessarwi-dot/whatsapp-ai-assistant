@@ -23,7 +23,7 @@ A production-ready WhatsApp AI agent with RAG, intelligent LLM routing, and pers
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+![License](https://img.shields.io/badge/License-Proprietary-red?style=flat-square)
 
 </p>
 
